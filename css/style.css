@@ -1,0 +1,113 @@
+.trait {
+    width: 50px;
+}
+
+/* ===== Section Contact ===== */
+.contact-section {
+    background: #f8f9fa;
+}
+
+.contact-section h2 {
+    font-weight: bold;
+    color: #000;
+}
+
+.contact-section p {
+    color: #555;
+}
+
+.contact-form .form-control {
+    border-radius: 10px;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    border-color: #000;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.contact-form button {
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #333;
+}
+
+
+
+/* ==== Section Produits ==== */
+.product-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Les images occupent toute la card */
+.product-card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Texte sous les cards */
+.product-card + h3 {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.product-card + h3 + p {
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* Espacement avec les autres sections */
+section.bg-light {
+    margin-bottom: 60px; /* Marge avec la section suivante */
+}
+
+
+
+
+/* ===== Media Queries ===== */
+@media (max-width: 992px) {
+    .contact-section h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-section p {
+        font-size: 0.9rem;
+        padding: 0 15px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .contact-form .form-control {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .product-card img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-card img {
+        height: 180px;
+    }
+}
